@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Download } from "lucide-react";
 import Typewriter from "./Typewriter";
 import SocialLinks from "./SocialLinks";
 import { profile } from "@/lib/data";
@@ -82,7 +82,7 @@ export default function Hero() {
 
             <motion.a
               href={profile.resumeUrl}
-              download
+              Download
               whileHover={{ scale: 1.03 }}
               whileTap={{ scale: 0.97 }}
               className="flex items-center gap-2 rounded-xl border border-border-glass bg-white/[0.03] px-6 py-3
