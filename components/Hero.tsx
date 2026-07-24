@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { ArrowRight, download } from "lucide-react";
+import { ArrowRight, Download } from "lucide-react";
 import Typewriter from "./Typewriter";
 import SocialLinks from "./SocialLinks";
 import { profile } from "@/lib/data";
@@ -89,7 +89,7 @@ export default function Hero() {
                          text-sm font-semibold text-ink-primary backdrop-blur-xl transition-colors duration-300
                          hover:border-accent-cyan/40 hover:text-accent-cyan"
             >
-              <download size={16} />
+              <Download size={16} />
               Download Resume
             </motion.a>
           </motion.div>
